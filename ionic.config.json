@@ -1,0 +1,7 @@
+{
+  "name": "irregular-verbs",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}

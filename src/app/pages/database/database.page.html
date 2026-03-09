@@ -1,0 +1,76 @@
+<ion-header class="database-header">
+  <div class="button-container">
+    <ion-button
+      (click)="goToHome()">
+      Retour au menu
+    </ion-button>
+  </div>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="database-content">
+
+  <div class="title-container">
+    <span class="title">Verbes</span>
+    <span class="subtitle">Ajoute, modifie ou supprime des verbes</span>
+  </div>
+
+  <div class="list-container">
+    <ion-list class="list">
+
+      <ion-item *ngFor="let verb of verbs; let i = index" class="item">
+
+        <ion-input
+          placeholder="Base verbale"
+          [(ngModel)]="verb.bv"
+          (ionBlur)="updateVerb()"
+          class="input">
+        </ion-input>
+
+        <ion-input
+          placeholder="Prétérit"
+          [(ngModel)]="verb.p"
+          (ionBlur)="updateVerb()"
+          class="input">
+        </ion-input>
+
+        <ion-input
+          placeholder="Participe passé"
+          [(ngModel)]="verb.pp"
+          (ionBlur)="updateVerb()"
+          class="input">
+        </ion-input>
+
+        <ion-input
+          placeholder="Traduction"
+          [(ngModel)]="verb.t"
+          (ionBlur)="updateVerb()"
+          class="input">
+        </ion-input>
+
+        <ion-button
+          color="danger"
+          (click)="deleteVerb(i)"
+          class="delete">
+          Delete
+        </ion-button>
+
+      </ion-item>
+
+    </ion-list>
+  </div>
+
+
+  <div class="new-item-container">
+    <ion-item class="new-item">
+      <ion-input placeholder="Base verbale" [(ngModel)]="newVerb.bv" class="input"></ion-input>
+      <ion-input placeholder="Prétérit" [(ngModel)]="newVerb.p" class="input"></ion-input>
+      <ion-input placeholder="Participe passé" [(ngModel)]="newVerb.pp" class="input"></ion-input>
+      <ion-input placeholder="Traduction" [(ngModel)]="newVerb.t" class="input"></ion-input>
+
+      <ion-button (click)="addVerb()" class="add">
+        Add
+      </ion-button>
+    </ion-item>
+  </div>
+
+</ion-content>

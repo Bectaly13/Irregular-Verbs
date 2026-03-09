@@ -1,0 +1,110 @@
+.learn-header {
+    -webkit-box-shadow: none;
+    box-shadow: none;
+
+    .button-container {
+        margin: 20px 0 -50px 20px;
+    }
+}
+
+.learn-content {
+    --background: var(--app-background);    
+
+    .title-container {
+        display: flex;
+        flex-direction: column;
+        justify-self: center;
+        gap: 15px;
+
+        margin-bottom: 30px;
+
+        .title {
+            display: flex;
+            justify-content: center;
+            color: black;
+            font-size: 6rem;
+            font-weight: bold;
+        }
+
+        .subtitle {
+            display: flex;
+            justify-content: center;
+            color:black;
+            font-size: 2rem;
+            font-style: italic;
+        }
+    }
+
+    .verb-container {
+        display: flex;
+        justify-content: center;
+
+        margin: 80px 0;
+
+        .verb-table {
+            width: 90vw;
+            border-collapse: collapse;
+            text-align: center;
+
+            th, td {
+                width: 25%;
+                padding: 20px;
+                border: 2px solid rgba(0,0,0,0.1);
+            }
+
+            .labels {
+                th {
+                    background: #787878;
+                    font-weight: bold;
+                    font-size: 1.2rem;
+                }
+            }
+
+            .values {
+                .cell {
+                    font-size: 1.6rem;
+                    font-weight: 500;
+                    cursor: pointer;
+                    transition: all 0.2s ease;
+
+                    span {
+                        user-select: none;
+                    }
+                }
+
+                .cell-hidden {
+                    background: #f5f5f5;
+                    color: #575757;
+
+                    &:hover {
+                        background: #e9e9e9;
+                    }
+                }
+
+                .cell-shown {
+                    background: #ffffff;
+                    color: black;
+                    font-weight: 600;
+                    cursor: default;
+                }
+            }
+        }
+    }
+
+    .button-container {
+        margin-top: auto;
+        padding: 40px 0;
+
+        display: flex;
+        justify-content: center;
+        
+        .new {
+            --border-radius: 12px;
+            font-size: 1.5rem;
+            --padding-top: 30px;
+            --padding-end: 30px;
+            --padding-bottom: 30px;
+            --padding-start: 30px;
+        }
+    }
+}

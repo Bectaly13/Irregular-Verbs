@@ -1,0 +1,83 @@
+.database-header {
+    -webkit-box-shadow: none;
+    box-shadow: none;
+
+    .button-container {
+        margin: 20px 0 -50px 20px;
+    }
+}
+
+.database-content {
+    --background: var(--app-background);
+
+    .title-container {
+        display: flex;
+        flex-direction: column;
+        justify-self: center;
+        gap: 15px;
+
+        margin-bottom: 30px;
+
+        .title {
+            display: flex;
+            justify-content: center;
+            color: black;
+            font-size: 6rem;
+            font-weight: bold;
+        }
+
+        .subtitle {
+            display: flex;
+            justify-content: center;
+            color:black;
+            font-size: 2rem;
+            font-style: italic;
+        }
+    }
+
+    .list-container {
+        display: flex;
+        justify-content: center;
+
+        .list {
+            border-radius: 12px;
+            width: 80vw;
+
+            .item {
+                transition: --background 0.2s ease;
+
+                &:hover {
+                    --background: rgba(58, 58, 58, 0.8);
+                }
+
+                .input {
+                    
+                }
+
+                .delete {
+
+                }
+            }
+        }
+    }
+
+    .new-item-container {
+        display: flex;
+        justify-content: center;
+
+        margin: 30px 0;
+
+        .new-item {
+            width: 80vw;
+            border-radius: 12px;
+
+            .input {
+
+            }
+
+            .add {
+
+            }
+        }
+    }
+}

@@ -1,0 +1,53 @@
+.home-content {
+    --background: var(--app-background);
+
+    .container {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-evenly;
+        height: 100%;
+    
+        .top {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+
+            .title-container {
+                display: flex;
+                justify-content: center;
+
+                .title {
+                    color: black;
+                    font-size: 6rem;
+                    font-weight: bold;
+                }
+            }
+
+            .logo-container {
+                display: flex;
+                justify-content: center;
+
+                .logo {
+                    height: 192px;
+                    width: auto;
+                    border-radius: 50%;
+                    border: 5px solid black;
+                }
+            }
+        }
+
+        .bottom{
+            .buttons-container {
+                display: flex;
+                justify-content: center;
+                flex-direction: line;
+                gap: 15px;
+
+                .button-container {
+                    display: flex;
+                    justify-content: center;
+                }
+            }
+        }
+    }
+}

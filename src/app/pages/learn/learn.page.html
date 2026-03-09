@@ -1,0 +1,57 @@
+<ion-header class="learn-header">
+  <div class="button-container">
+    <ion-button
+      (click)="goToHome()">
+      Retour au menu
+    </ion-button>
+  </div>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="learn-content">
+
+  <div class="title-container">
+    <span class="title">Apprendre</span>
+    <span class="subtitle">Teste tes connaissances</span>
+  </div>
+
+  <div class="verb-container" *ngIf="currentVerb">
+
+    <table class="verb-table">
+
+      <tr class="labels">
+        <th>BASE VERBALE</th>
+        <th>PRÉTÉRIT</th>
+        <th>PARTICIPE PASSÉ</th>
+        <th>TRADUCTION</th>
+      </tr>
+
+      <tr class="values">
+
+        <td
+          *ngFor="let i of [0,1,2,3]"
+          (click)="toggle(i)"
+          class="cell"
+          [ngClass]="{
+            'cell-shown': visible[i],
+            'cell-hidden': !visible[i]
+          }">
+
+          <span>
+            {{ visible[i] ? getValue(i) : "?"}}
+          </span>
+
+        </td>
+
+      </tr>
+
+    </table>
+
+  </div>
+
+  <div class="button-container">
+    <ion-button (click)="pickVerb()" class="new">
+      Nouveau verbe
+    </ion-button>
+  </div>
+
+</ion-content>
